@@ -36,8 +36,8 @@ unsigned long lastSyncTime = 0;
 
 
 // OpenWeatherMap API key and city
-String weatherApiKey = "27bc2fb4c5f90ffb5a28c9672588ac22";
-String GOOGLE_API_KEY = "AIzaSyDY-YJp0x2tZs6JLZ4WcGD5mwsKdPppgKk";
+String weatherApiKey = "";
+String GOOGLE_API_KEY = "";
 
 String city = "";
 // Update intervals
